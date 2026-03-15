@@ -18,8 +18,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the rest of the application
 COPY . .
 
+# Make start.sh executable
+RUN chmod +x start.sh
+
 # Expose port
 EXPOSE 8501
 
-# Start Ollama server in background and run Streamlit
-CMD ollama serve & streamlit run app.py --server.port 8501 --server.headless true --server.runOnSave false
+# Start the application
+CMD ["./start.sh"]
