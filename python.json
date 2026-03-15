@@ -1,0 +1,45 @@
+{
+ "python_intro": "Python là ngôn ngữ lập trình dễ học và phổ biến. Nó được dùng cho web, AI, data science, automation và nhiều lĩnh vực khác.",
+
+ "install_python": "Để cài Python bạn tải từ python.org rồi cài đặt. Sau đó có thể chạy code bằng lệnh: python file.py",
+
+ "hello_world": "Ví dụ chương trình Python đơn giản:\n\nprint('Hello World')",
+
+ "variables": "Biến trong Python được tạo bằng cách gán giá trị.\nVí dụ:\n\nx = 10\nname = 'John'",
+
+ "data_types": "Một số kiểu dữ liệu cơ bản trong Python gồm:\n- int (số nguyên)\n- float (số thực)\n- str (chuỗi)\n- bool (True/False)",
+
+ "print_function": "Hàm print() dùng để hiển thị dữ liệu ra màn hình.\n\nprint('Xin chào')",
+
+ "input_function": "Hàm input() dùng để nhận dữ liệu từ người dùng.\n\nname = input('Nhập tên: ')",
+
+ "if_statement": "Câu lệnh if dùng để kiểm tra điều kiện.\n\nx = 10\nif x > 5:\n    print('x lớn hơn 5')",
+
+ "if_else": "Ví dụ if else:\n\nx = 3\nif x > 5:\n    print('Lớn hơn 5')\nelse:\n    print('Nhỏ hơn hoặc bằng 5')",
+
+ "for_loop": "Vòng lặp for dùng để lặp qua danh sách.\n\nfor i in range(5):\n    print(i)",
+
+ "while_loop": "Vòng lặp while chạy khi điều kiện đúng.\n\ni = 0\nwhile i < 5:\n    print(i)\n    i += 1",
+
+ "lists": "List là danh sách phần tử.\n\nnumbers = [1,2,3,4]\nprint(numbers[0])",
+
+ "list_add": "Thêm phần tử vào list.\n\nnumbers = [1,2]\nnumbers.append(3)",
+
+ "dictionary": "Dictionary lưu dữ liệu dạng key:value.\n\nperson = {\n 'name':'John',\n 'age':25\n}",
+
+ "functions": "Function giúp tái sử dụng code.\n\ndef say_hello():\n    print('Hello')",
+
+ "function_parameters": "Function có tham số.\n\ndef greet(name):\n    print('Hello', name)",
+
+ "return_value": "Function có thể trả về giá trị.\n\ndef add(a,b):\n    return a+b",
+
+ "classes": "Class dùng cho lập trình hướng đối tượng.\n\nclass Person:\n    def __init__(self,name):\n        self.name = name",
+
+ "file_read": "Đọc file trong Python.\n\nwith open('file.txt','r') as f:\n    data = f.read()",
+
+ "file_write": "Ghi file trong Python.\n\nwith open('file.txt','w') as f:\n    f.write('Hello')",
+
+ "try_except": "Xử lý lỗi bằng try except.\n\ntry:\n    x = 1/0\nexcept:\n    print('Có lỗi xảy ra')",
+
+ "modules": "Module là file Python chứa code. Bạn có thể import module.\n\nimport math\nprint(math.sqrt(16))"
+}
